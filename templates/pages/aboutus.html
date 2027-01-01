@@ -1,33 +1,67 @@
 {% extends "base/subpage.html" %}
+{% set active_page = 'about' %}
 
-{% block subheading %}About Us{% endblock %}
+{% block title %}About Us — RT Las Palmas{% endblock %}
+{% block og_title %}About Us — RT Las Palmas{% endblock %}
 
 {% block breadcrumb %}
-    <li><a href="{{ root }}aboutus.html">About Us</a></li>
+    <li aria-current="page">About Us</li>
+{% endblock %}
 
+{% block subheading %}About Us{% endblock %}
+{% block subheading_intro %}
+    <p class="page-banner__subtitle">Meet the people and perspective behind RT Las Palmas.</p>
 {% endblock %}
 
 {% block content %}
-
-
-<div class="container">
-
-    <div class="row spacer20"></div>
-
-            <p>
-<strong>About the CEO:</strong>
-  <p>My wife Tammy and I have enjoyed exploring 49 of the 50 states in the USA as well as many countries throughout the world, with more upcoming! My wife's specialty is <em>English as a Second Language</em> and I have a PhD in <em>Intercultural Studies</em>. We are both amateur musicians and are enjoying our grandchildren.</p>
-
-  <p>Over the years we have acquired investments in various places that we, tourists, and long-stay clients have enjoyed. We have lived not only throughout the USA, but also in Central America, Southeast Asia, and the Middle East.</p>
-            </p>
-            <p>
-<strong>Why We Chose These Properties:</strong> When we are looking for locations in which to invest, we think about the things that are enjoyable to us and that would be attractive to other guests. For us that often means finding places near water and attractions. Our properties have spectacular lake and creek views. Some are near boating, swimming, and other outdoor experiences, besides various tourist locations.
-            </p>
-
-</div>
-        <div class="col-md-4 text-center">
-            <img src="{{ media }}img/randytammywelcome.jpg" alt="">
+<div class="about-layout">
+    <div class="about-story" data-reveal>
+        <div class="about-story__block">
+            <h2>About the CEO</h2>
+            <p>My wife Tammy and I have enjoyed exploring 49 of the 50 states in the USA as well as many countries throughout the world, with more upcoming! My wife's specialty is <em>English as a Second Language</em> and I have a PhD in <em>Intercultural Studies</em>. We are both amateur musicians and are enjoying our grandchildren.</p>
+            <p>Over the years we have acquired investments in various places that we, tourists, and long-stay clients have enjoyed. We have lived not only throughout the USA, but also in Central America, Southeast Asia, and the Middle East.</p>
         </div>
 
+        <div class="about-story__block">
+            <h2>Why We Chose These Properties</h2>
+            <p>When we are looking for locations in which to invest, we think about the things that are enjoyable to us and that would be attractive to other guests. For us that often means finding places near water and attractions. Our properties have spectacular lake and creek views. Some are near boating, swimming, and other outdoor experiences, besides various tourist locations.</p>
+        </div>
+    </div>
 
+    <aside class="portrait-card" data-reveal>
+        <div class="portrait-card__media">
+            <img src="{{ media }}img/randytammywelcome.jpg" alt="Randy and Tammy Smith smiling outdoors with turquoise water behind them" width="1252" height="835">
+        </div>
+        <div class="portrait-card__caption">
+            <p class="portrait-card__name">Randy &amp; Tammy Smith</p>
+            <p class="portrait-card__role">RT Las Palmas</p>
+        </div>
+    </aside>
+</div>
+
+<div class="stats-row" data-reveal>
+    <div class="stat-card">
+        <p class="stat-card__value">49 / 50</p>
+        <p class="stat-card__label">U.S. States Explored</p>
+    </div>
+    <div class="stat-card">
+        <p class="stat-card__value">4 Regions</p>
+        <p class="stat-card__label">USA, Central America, SE Asia &amp; Middle East</p>
+    </div>
+    <div class="stat-card">
+        <p class="stat-card__value">Waterfront</p>
+        <p class="stat-card__label">Lake &amp; Creek View Properties</p>
+    </div>
+</div>
+
+<div class="cta-band" data-reveal>
+    <div>
+        <h2>Ready to Connect?</h2>
+        <p>Whether you're planning a volunteer tourism trip, asking about a stay in Branson, or inquiring about long-term housing, we'd love to hear from you.</p>
+    </div>
+    <a class="btn btn--gold" href="{{ root }}contactus.html">
+        Contact Us
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </a>
+</div>
 {% endblock %}

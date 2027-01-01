@@ -1,26 +1,37 @@
 {% extends "base/subpage.html" %}
+{% set active_page = 'contact' %}
 
-{% block subheading %}Contact Us{% endblock %}
+{% block title %}Contact Us — RT Las Palmas{% endblock %}
+{% block og_title %}Contact Us — RT Las Palmas{% endblock %}
 
 {% block breadcrumb %}
-    <li><a href="{{ root }}contactus.html">Contact Us</a></li>
+    <li aria-current="page">Contact Us</li>
+{% endblock %}
 
+{% block subheading %}Contact Us{% endblock %}
+{% block subheading_intro %}
+    <p class="page-banner__subtitle">Send us a message regarding volunteer tourism trips, nightly rentals, or long-term housing.</p>
 {% endblock %}
 
 {% block content %}
-
-
-
-
-<div class="row">
-    <div class="col-md-12">
-
-        <iframe id="JotFormIFrame" onload="window.parent.scrollTo(0,0)" allowtransparency="true" src="http://form.jotform.us/form/50776438490161" frameborder="0" style="width:100%; height:732px; border:none;" scrolling="no"></iframe>
-
-<script type="text/javascript">window.handleIFrameMessage = function(e) {var args = e.data.split(":");var iframe = document.getElementById("JotFormIFrame");if (!iframe)return;switch (args[0]) {case "scrollIntoView":iframe.scrollIntoView();break;case "setHeight":iframe.style.height = args[1] + "px";break;case "collapseErrorPage":if (iframe.clientHeight > window.innerHeight) {iframe.style.height = window.innerHeight + "px";}break;case "reloadPage":window.location.reload();break;}};if (window.addEventListener) {window.addEventListener("message", handleIFrameMessage, false);} else if (window.attachEvent) {window.attachEvent("onmessage", handleIFrameMessage);}</script>
-
-
+<div class="contact-layout" data-reveal>
+    <div class="contact-card">
+        <div class="contact-frame-wrap">
+            <iframe
+                id="JotFormIFrame"
+                class="contact-iframe"
+                title="RT Las Palmas Contact Form"
+                allowtransparency="true"
+                src="https://form.jotform.us/form/50776438490161"
+                loading="lazy"
+                scrolling="no"
+            ></iframe>
+        </div>
     </div>
-</div>
 
+    <p class="contact-fallback">
+        Having trouble viewing the embedded form?
+        <a href="https://form.jotform.us/form/50776438490161" target="_blank" rel="noopener noreferrer">Open the contact form directly in a new tab</a>.
+    </p>
+</div>
 {% endblock %}

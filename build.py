@@ -78,11 +78,19 @@ def build():
 
     # copy static files
     print('Copying static files')
-    shutil.copytree('static', os.path.join(BUILD_DIR, 'static'))
+    shutil.copytree(
+        'static',
+        os.path.join(BUILD_DIR, 'static'),
+        ignore=shutil.ignore_patterns('.DS_Store'),
+    )
 
     # copy media files
     print('Copying media files')
-    shutil.copytree('media', os.path.join(BUILD_DIR, 'media'))
+    shutil.copytree(
+        'media',
+        os.path.join(BUILD_DIR, 'media'),
+        ignore=shutil.ignore_patterns('.DS_Store'),
+    )
 
     # copy bower resources
     if os.path.exists('bower_components'):

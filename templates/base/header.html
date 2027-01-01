@@ -1,18 +1,37 @@
-<header id="home">
-    <nav class="navbar navbar-fixed-top" role="navigation">
-        <div class="navbar-inner">
-            <div class="container">
-                <!-- logo with back to top -->
+<header class="site-header" id="top">
+    <nav class="container navbar" aria-label="Primary navigation">
+        <a class="brand" href="{{ root }}index.html" aria-label="RT Las Palmas Home">
+            <img class="brand__logo" src="{{ media }}img/logo-emblem.png" alt="" width="48" height="38">
+            <span class="brand__text">
+                <span class="brand__name">RT Las Palmas</span>
+                <span class="brand__tagline">Short &amp; Long Term Stays</span>
+            </span>
+        </a>
 
-                <ul class="nav navbar-nav">
+        <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Open navigation menu"
+        >
+            <span class="nav-toggle__bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
 
-                    <li><a href="{{ root }}index.html">Home</a></li>
-                    <li><a href="{{ root }}aboutus.html">About Us</a></li>
-                    <li><a href="{{ root }}contactus.html">Contact Us</a></li>
-
-                </ul>
-                <!-- Menu End -->
-            </div>
-        </div>
+        <ul class="nav-links" id="primary-menu">
+            <li>
+                <a href="{{ root }}index.html"{% if active_page == 'home' %} aria-current="page"{% endif %}>Home</a>
+            </li>
+            <li>
+                <a href="{{ root }}aboutus.html"{% if active_page == 'about' %} aria-current="page"{% endif %}>About Us</a>
+            </li>
+            <li>
+                <a class="nav-cta" href="{{ root }}contactus.html"{% if active_page == 'contact' %} aria-current="page"{% endif %}>Contact Us</a>
+            </li>
+        </ul>
     </nav>
 </header>
