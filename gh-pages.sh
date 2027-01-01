@@ -1,5 +1,5 @@
-python build.py
-git clone https://github.com/NathanRSmith/FCCWebsite.git .gh-pages --branch=gh-pages
+python3 build.py
+git clone https://github.com/drrandal/RTLasPalmas.git .gh-pages --branch=gh-pages
 cd .gh-pages/
 git rm -r .
 cp -r ../build/* .
